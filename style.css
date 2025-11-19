@@ -1,0 +1,225 @@
+@font-face {
+    font-family: MyriadProRegular;
+    src: url("fonts/MyriadProRegular.ttf");
+    font-weight: 700;
+}
+
+body{
+    margin: 0;
+}
+
+.contentContainer{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.beforeMain{
+    position: fixed;
+    background-image: url("img/IMG_20250206_134127_641.png");
+    height: 190px;
+    width: 100%;
+    background-repeat: repeat-x;
+    top: 0;
+}
+
+.backImgMain{
+    height: 600px;
+    width: 100%;
+    opacity: 0.1;
+    position: fixed;
+    background-image: url("img/logo_uk.svg");
+    background-size: 600px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1{
+    font-family: MyriadProRegular;
+    color: #64a6dd;
+    font-size: 50px;
+}
+
+h2{
+    font-family: MyriadProRegular;
+    color: #64a6dd;
+    margin: 0;
+    font-size: 45px;
+}
+
+.textContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.containerAnim{
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    right: 15%;
+}
+
+.containerAnim>img{
+    height: 160px;
+    width: 30px;
+}
+
+#canvas1{
+    width: 200px;
+    height: 160px;
+}
+
+@media (max-width: 1600px) {
+    .backImgMain{
+        height: 500px;
+        background-size: 500px;
+    }
+    
+    h1{
+        font-size: 45px;
+    }
+    
+    h2{
+        font-size: 40px;
+    }
+    
+}
+
+@media (max-width: 1200px) {
+    .backImgMain{
+        height: 400px;
+        background-size: 400px;
+    }
+    
+    h1{
+        font-size: 40px;
+    }
+    
+    h2{
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 900px) {
+    .backImgMain{
+        height: 300px;
+        background-size: 300px;
+    }
+    
+    h1{
+        font-size: 35px;
+    }
+    
+    h2{
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 800px) {
+    h1{
+        font-size: 35px;
+        width: 500px;
+    }
+
+    .beforeMain{
+        background-size: 500px;
+        height: 120px;
+        width: 100%;
+    }
+
+    .backImgMain{
+        top: 120px;
+    }
+
+    .textContainer{
+        position: fixed;
+        top: 180px;
+        width: 100%;
+    }
+}
+
+@media (max-height: 800px) {
+    .containerAnim{
+        right: 10%;
+    }
+}
+
+@media (max-width: 500px) {
+    .textContainer{
+        top: 140px;
+    }
+
+    h1{
+        font-size: 30px;
+        width: 400px;
+    }
+    
+    h2{
+        font-size: 25px;
+    }
+
+    .backImgMain{
+        top: 100px;
+        height: 250px;
+        background-size: 250px;
+    }
+
+    .containerAnim{
+        right: 5%;
+    }
+}
+
+@media (max-height: 568px) {
+    .containerAnim{
+        display: none;
+    }
+}
+
+@media (max-width: 384px){
+    h1{
+        font-size: 25px;
+        width: 300px;
+    }
+
+    h2{
+        font-size: 20px;
+    }
+
+    .beforeMain{
+        background-size: 300px;
+        height: 80px;
+    }
+
+    .backImgMain{
+        top: 80px;
+        height: 200px;
+        background-size: 200px;
+    }
+
+    .textContainer{
+        top: 120px;
+    }
+}
+
+@media (max-width: 320px) {
+    h1{
+        font-size: 20px;
+        width: 260px;
+    }
+
+    h2{
+        font-size: 18px;
+    }
+
+    .beforeMain{
+        background-size: 280px;
+        height: 80px;
+    }
+}
